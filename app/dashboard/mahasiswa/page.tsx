@@ -60,3 +60,23 @@ const cplListInitial: CPLData[] = [
     status: "tercapai",
     courses: [
       { code: "TIO3401", name: "Metodologi Penelitian", sks: 2, grade: 90.1 },
+      { code: "TIO3201", name: "Statistika Industri I", sks: 3, grade: 86.5 },
+    ],
+  },
+  {
+    id: 4,
+    code: "CPL 4",
+    name: "Keterampilan Kerja Khusus (Mampu merancang, memperbaiki, dan mengoperasikan sistem terintegrasi)",
+    score: 85,
+    status: "tercapai",
+    courses: [
+      { code: "TIO3301", name: "Perencanaan & Pengendalian Produksi", sks: 3, grade: 91.2 },
+      { code: "TIO3302", name: "Desain Sistem Kerja & Ergonomi", sks: 4, grade: 83.8 },
+    ],
+  },
+  {
+    id: 5,
+    code: "CPL 5",
+    name: "Mampu memformulasi dan menyelesaikan masalah rekayasa sistem industri",
+    score: 75,
+    status: "belum_tercapai",
