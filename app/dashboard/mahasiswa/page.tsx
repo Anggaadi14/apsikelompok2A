@@ -39,3 +39,24 @@ const cplListInitial: CPLData[] = [
     courses: [
       { code: "UNI101", name: "Pendidikan Pancasila", sks: 2, grade: 85 },
       { code: "TIO3002", name: "Pengantar Teknik Industri", sks: 2, grade: 80 },
+    ],
+  },
+  {
+    id: 2,
+    code: "CPL 2",
+    name: "Penguasaan Pengetahuan (Menguasai konsep matematika, sains, dan prinsip rekayasa)",
+    score: 78,
+    status: "belum_tercapai",
+    courses: [
+      { code: "TIO3102", name: "Kalkulus I", sks: 3, grade: 75.8 },
+      { code: "BIO3303", name: "Fisika Teknik Industri", sks: 2, grade: 71.9 },
+    ],
+  },
+  {
+    id: 3,
+    code: "CPL 3",
+    name: "Keterampilan Kerja Umum (Mampu menerapkan pemikiran logis, kritis, dan sistematis)",
+    score: 88,
+    status: "tercapai",
+    courses: [
+      { code: "TIO3401", name: "Metodologi Penelitian", sks: 2, grade: 90.1 },
