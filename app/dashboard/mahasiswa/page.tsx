@@ -80,3 +80,24 @@ const cplListInitial: CPLData[] = [
     name: "Mampu memformulasi dan menyelesaikan masalah rekayasa sistem industri",
     score: 75,
     status: "belum_tercapai",
+    courses: [
+      { code: "TIO3303", name: "Penelitian Operasional I", sks: 3, grade: 74.5 },
+      { code: "TIO3402", name: "Analisis Keputusan", sks: 2, grade: 87.0 },
+    ],
+  },
+  {
+    id: 6,
+    code: "CPL 6",
+    name: "Mampu merancang eksperimen dan menganalisis data rekayasa",
+    score: null,
+    status: "belum_ditempuh",
+    courses: [],
+  },
+  {
+    id: 7,
+    code: "CPL 7",
+    name: "Mampu menggunakan metode, keterampilan, dan peralatan teknik modern untuk praktik rekayasa",
+    score: 86,
+    status: "tercapai",
+    courses: [
+      { code: "TIO3303", name: "Simulasi Komputer", sks: 3, grade: 93.8 },
