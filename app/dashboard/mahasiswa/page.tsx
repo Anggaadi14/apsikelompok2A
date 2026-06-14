@@ -101,3 +101,24 @@ const cplListInitial: CPLData[] = [
     status: "tercapai",
     courses: [
       { code: "TIO3303", name: "Simulasi Komputer", sks: 3, grade: 93.8 },
+      { code: "TIO3304", name: "Sistem Informasi Industri", sks: 3, grade: 84.5 },
+    ],
+  },
+  {
+    id: 8,
+    code: "CPL 8",
+    name: "Memiliki tanggung jawab profesional, sosial, dan kepedulian lingkungan",
+    score: null,
+    status: "belum_ditempuh",
+    courses: [],
+  },
+  {
+    id: 9,
+    code: "CPL 9",
+    name: "Mampu berkomunikasi secara efektif baik lisan maupun tulisan",
+    score: 83,
+    status: "tercapai",
+    courses: [
+      { code: "BIO3305", name: "Kimia Dasar", sks: 2, grade: 84.1 },
+      { code: "BIO3306", name: "Praktikum Kimia Dasar", sks: 1, grade: 89.2 },
+    ],
