@@ -142,3 +142,24 @@ const courseGradesInitial: CourseGrade[] = [
   { code: "BIO3306", name: "Praktikum Kimia Dasar", sks: 1, semester: 1, uk1: 0, uk2: 60, uk3: 60, uk4: 0, uk5: 0, nilaiAkhir: 89.20, nilaiSkala100: 89.20, gradeLetter: "A", cplMapped: ["CPL 9"] },
   { code: "TIO3102", name: "Kalkulus I", sks: 3, semester: 1, uk1: 10, uk2: 70, uk3: 75, uk4: 10, uk5: 0, nilaiAkhir: 75.80, nilaiSkala100: 75.80, gradeLetter: "B+", cplMapped: ["CPL 2"] },
   // Semester 2
+  { code: "TIO3001", name: "KALKULUS II", sks: 3, semester: 2, uk1: 0, uk2: 52, uk3: 52, uk4: 0, uk5: 0, nilaiAkhir: 80.20, nilaiSkala100: 80.20, gradeLetter: "B+", cplMapped: ["CPL 2"] },
+  { code: "TIO3002", name: "Pengantar Teknik Industri", sks: 2, semester: 2, uk1: 0, uk2: 80, uk3: 80, uk4: 0, uk5: 0, nilaiAkhir: 80.00, nilaiSkala100: 80.00, gradeLetter: "A-", cplMapped: ["CPL 1"] },
+  { code: "TIO3003", name: "Menggambar Teknik", sks: 2, semester: 2, uk1: 0, uk2: 78, uk3: 78, uk4: 0, uk5: 0, nilaiAkhir: 78.00, nilaiSkala100: 78.00, gradeLetter: "B+", cplMapped: ["CPL 7"] },
+  { code: "TIO3004", name: "Fisika Dasar II", sks: 3, semester: 2, uk1: 0, uk2: 72, uk3: 72, uk4: 0, uk5: 0, nilaiAkhir: 72.00, nilaiSkala100: 72.00, gradeLetter: "B", cplMapped: ["CPL 2"] },
+  { code: "TIO3005", name: "Material Teknik", sks: 2, semester: 2, uk1: 0, uk2: 85, uk3: 85, uk4: 0, uk5: 0, nilaiAkhir: 85.00, nilaiSkala100: 85.00, gradeLetter: "A", cplMapped: ["CPL 1"] },
+  // Semester 3
+  { code: "TIO3201", name: "Statistika Industri I", sks: 3, semester: 3, uk1: 15, uk2: 88, uk3: 88, uk4: 10, uk5: 10, nilaiAkhir: 86.50, nilaiSkala100: 86.50, gradeLetter: "A", cplMapped: ["CPL 3"] },
+  { code: "TIO3202", name: "Mekanika Rekayasa", sks: 3, semester: 3, uk1: 10, uk2: 62, uk3: 62, uk4: 10, uk5: 0, nilaiAkhir: 64.00, nilaiSkala100: 64.00, gradeLetter: "C+", cplMapped: ["CPL 2"] },
+  { code: "TIO3203", name: "Teori Probabilitas", sks: 2, semester: 3, uk1: 0, uk2: 75, uk3: 75, uk4: 0, uk5: 0, nilaiAkhir: 75.00, nilaiSkala100: 75.00, gradeLetter: "B+", cplMapped: ["CPL 2"] },
+  { code: "TIO3204", name: "Psikologi Industri", sks: 2, semester: 3, uk1: 20, uk2: 82, uk3: 85, uk4: 15, uk5: 15, nilaiAkhir: 83.50, nilaiSkala100: 83.50, gradeLetter: "A-", cplMapped: ["CPL 9"] },
+  // Semester 4
+  { code: "TIO3301", name: "Perencanaan & Pengendalian Produksi", sks: 3, semester: 4, uk1: 20, uk2: 90, uk3: 92, uk4: 20, uk5: 20, nilaiAkhir: 91.20, nilaiSkala100: 91.20, gradeLetter: "A", cplMapped: ["CPL 4"] },
+  { code: "TIO3302", name: "Desain Sistem Kerja & Ergonomi", sks: 4, semester: 4, uk1: 15, uk2: 80, uk3: 82, uk4: 15, uk5: 25, nilaiAkhir: 83.80, nilaiSkala100: 83.80, gradeLetter: "A-", cplMapped: ["CPL 4"] },
+  { code: "TIO3303", name: "Penelitian Operasional I", sks: 3, semester: 4, uk1: 10, uk2: 72, uk3: 75, uk4: 10, uk5: 0, nilaiAkhir: 74.50, nilaiSkala100: 74.50, gradeLetter: "B", cplMapped: ["CPL 5"] },
+  { code: "TIO3304", name: "Sistem Informasi Industri", sks: 3, semester: 4, uk1: 20, uk2: 85, uk3: 85, uk4: 15, uk5: 20, nilaiAkhir: 84.50, nilaiSkala100: 84.50, gradeLetter: "A-", cplMapped: ["CPL 7"] },
+  // Semester 5
+  { code: "TIO3401", name: "Metodologi Penelitian", sks: 2, semester: 5, uk1: 15, uk2: 90, uk3: 92, uk4: 15, uk5: 15, nilaiAkhir: 90.10, nilaiSkala100: 90.10, gradeLetter: "A", cplMapped: ["CPL 3"] },
+  { code: "TIO3402", name: "Analisis Keputusan", sks: 2, semester: 5, uk1: 20, uk2: 88, uk3: 85, uk4: 20, uk5: 20, nilaiAkhir: 87.00, nilaiSkala100: 87.00, gradeLetter: "A", cplMapped: ["CPL 5"] },
+];
+
+export default function StudentDashboard() {
