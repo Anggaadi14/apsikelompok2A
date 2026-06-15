@@ -163,3 +163,24 @@ const courseGradesInitial: CourseGrade[] = [
 ];
 
 export default function StudentDashboard() {
+  // Navigation tabs: 'dashboard' | 'detail-cpl' | 'riwayat-nilai'
+  const [activeTab, setActiveTab] = useState<"dashboard" | "detail-cpl" | "riwayat-nilai">("riwayat-nilai"); // Default to riwayat-nilai for review
+  const [activeSemesterDropdown, setActiveSemesterDropdown] = useState(false);
+  const [selectedSemester, setSelectedSemester] = useState("Ganjil 2024/2025");
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  // States for dynamic interactions
+  const [hoveredCpl, setHoveredCpl] = useState<CPLData | null>(null);
+  const [tooltipPos, setTooltipPos] = useState({ x: 0, y: 0 });
+  const [highlightedStat, setHighlightedStat] = useState<string | null>(null);
+
+  // Riwayat Nilai Search & Filter & Sort States
+  const [transcriptSearch, setTranscriptSearch] = useState("");
+  const [transcriptSemesterFilter, setTranscriptSemesterFilter] = useState("all");
+  const [transcriptSortBy, setTranscriptSortBy] = useState("semester-asc");
+
+  // Detail CPL Active Expanded Card
+  const [expandedCplCard, setExpandedCplCard] = useState<number | null>(null);
+
+  // Simulation loading / Download actions
+  const [isDownloading, setIsDownloading] = useState(false);
