@@ -122,3 +122,23 @@ const cplListInitial: CPLData[] = [
       { code: "BIO3305", name: "Kimia Dasar", sks: 2, grade: 84.1 },
       { code: "BIO3306", name: "Praktikum Kimia Dasar", sks: 1, grade: 89.2 },
     ],
+  },
+  {
+    id: 10,
+    code: "CPL 10",
+    name: "Mampu belajar sepanjang hayat dan beradaptasi terhadap perubahan",
+    score: null,
+    status: "belum_ditempuh",
+    courses: [],
+  },
+];
+
+// Exactly 19 courses as shown in the figma counter and matching student transcript
+const courseGradesInitial: CourseGrade[] = [
+  // Semester 1
+  { code: "BIO3303", name: "Fisika Teknik Industri", sks: 2, semester: 1, uk1: 0, uk2: 50, uk3: 50, uk4: 0, uk5: 0, nilaiAkhir: 71.90, nilaiSkala100: 71.90, gradeLetter: "B", cplMapped: ["CPL 2"] },
+  { code: "BIO3304", name: "Praktikum Fisika Industri", sks: 1, semester: 1, uk1: 0, uk2: 45, uk3: 45, uk4: 0, uk5: 0, nilaiAkhir: 67.60, nilaiSkala100: 67.60, gradeLetter: "B", cplMapped: ["CPL 2"] },
+  { code: "BIO3305", name: "Kimia Dasar", sks: 2, semester: 1, uk1: 0, uk2: 55, uk3: 55, uk4: 0, uk5: 0, nilaiAkhir: 84.10, nilaiSkala100: 84.10, gradeLetter: "A-", cplMapped: ["CPL 9"] },
+  { code: "BIO3306", name: "Praktikum Kimia Dasar", sks: 1, semester: 1, uk1: 0, uk2: 60, uk3: 60, uk4: 0, uk5: 0, nilaiAkhir: 89.20, nilaiSkala100: 89.20, gradeLetter: "A", cplMapped: ["CPL 9"] },
+  { code: "TIO3102", name: "Kalkulus I", sks: 3, semester: 1, uk1: 10, uk2: 70, uk3: 75, uk4: 10, uk5: 0, nilaiAkhir: 75.80, nilaiSkala100: 75.80, gradeLetter: "B+", cplMapped: ["CPL 2"] },
+  // Semester 2
