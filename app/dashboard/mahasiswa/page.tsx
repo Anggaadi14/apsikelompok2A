@@ -225,3 +225,24 @@ export default function StudentDashboard() {
             a.download = `Laporan_CPL_I0320045_Ahmad_Fadli.txt`;
             document.body.appendChild(a);
             a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+          }, 400);
+          return 100;
+        }
+        return prev + 25;
+      });
+    }, 200);
+  };
+
+  // Handle Export to Excel Simulation
+  const handleExportExcel = () => {
+    if (isExporting) return;
+    setIsExporting(true);
+    triggerToast("Mengekspor data mata kuliah...", "info");
+
+    setTimeout(() => {
+      setIsExporting(false);
+      triggerToast("Data nilai berhasil diekspor ke format Excel!", "success");
+
+      let csvContent = "data:text/csv;charset=utf-8,";
