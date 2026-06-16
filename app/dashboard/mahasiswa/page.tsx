@@ -205,3 +205,23 @@ export default function StudentDashboard() {
     if (isDownloading) return;
     setIsDownloading(true);
     setDownloadProgress(0);
+    triggerToast("Memulai kompilasi laporan CPL...", "info");
+
+    const interval = setInterval(() => {
+      setDownloadProgress((prev) => {
+        if (prev >= 100) {
+          clearInterval(interval);
+          setTimeout(() => {
+            setIsDownloading(false);
+            triggerToast("Laporan CPL berhasil diunduh!", "success");
+            
+            const reportData = `SICPL - PORTAL MAHASISWA\n=========================\nLaporan Capaian Pembelajaran Lulusan (CPL)\n\nMahasiswa: Ahmad Fadli\nNIM: I0320045\nProdi: Teknik Industri UNS\nIPK Kumulatif: 3.75\n\nRingkasan CPL:\n- CPL Tercapai: 6/10\n- Belum Tercapai: 2/10\n- Belum Ditempuh: 2/10\n- Rata-rata Nilai CPL: 85.00\n\nRincian Nilai CPL:\n` + 
+              cplListInitial.map(c => `- ${c.code}: ${c.score !== null ? c.score : "Belum Ditempuh"} (${c.status.toUpperCase().replace('_', ' ')})`).join("\n");
+            
+            const blob = new Blob([reportData], { type: "text/plain" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = `Laporan_CPL_I0320045_Ahmad_Fadli.txt`;
+            document.body.appendChild(a);
+            a.click();
