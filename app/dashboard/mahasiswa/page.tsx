@@ -246,3 +246,24 @@ export default function StudentDashboard() {
       triggerToast("Data nilai berhasil diekspor ke format Excel!", "success");
 
       let csvContent = "data:text/csv;charset=utf-8,";
+      csvContent += "No,Semester,Kode MK,Nama Mata Kuliah,SKS,UK1,UK2,UK3,UK4,UK5,Nilai Akhir,Nilai Skala 100,Huruf\n";
+      
+      courseGradesInitial.forEach((g, idx) => {
+        const row = [
+          idx + 1,
+          g.semester,
+          g.code,
+          g.name,
+          g.sks,
+          g.uk1,
+          g.uk2,
+          g.uk3,
+          g.uk4,
+          g.uk5,
+          g.nilaiAkhir.toFixed(2),
+          g.nilaiSkala100.toFixed(2),
+          g.gradeLetter
+        ].join(",");
+        csvContent += row + "\n";
+      });
+
