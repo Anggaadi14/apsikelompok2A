@@ -267,3 +267,23 @@ export default function StudentDashboard() {
         csvContent += row + "\n";
       });
 
+      const encodedUri = encodeURI(csvContent);
+      const link = document.createElement("a");
+      link.setAttribute("href", encodedUri);
+      link.setAttribute("download", `Riwayat_Nilai_I0320045_Ahmad_Fadli.csv`);
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }, 1500);
+  };
+
+  // Filtering and Sorting logic for the new high-fidelity table
+  const getFilteredAndSortedGrades = () => {
+    let result = [...courseGradesInitial];
+
+    // 1. Filter by Search input (Course code or Course name)
+    if (transcriptSearch.trim() !== "") {
+      const q = transcriptSearch.toLowerCase();
+      result = result.filter(g => 
+        g.code.toLowerCase().includes(q) || 
+        g.name.toLowerCase().includes(q)
