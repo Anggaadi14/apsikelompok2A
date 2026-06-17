@@ -329,3 +329,24 @@ export default function StudentDashboard() {
         return "bg-emerald-50 text-emerald-600 border border-emerald-100";
       case "B+":
         return "bg-indigo-50 text-indigo-700 border border-indigo-100";
+      case "B":
+        return "bg-blue-50 text-blue-700 border border-blue-100";
+      case "B-":
+        return "bg-amber-50 text-amber-700 border border-amber-100";
+      case "C+":
+        return "bg-amber-100 text-amber-800 border border-amber-200";
+      case "C":
+        return "bg-orange-50 text-orange-700 border border-orange-100";
+      default:
+        return "bg-rose-50 text-rose-700 border border-rose-100";
+    }
+  };
+
+  return (
+    <div className="min-h-screen bg-slate-50 text-slate-800 flex flex-col font-sans selection:bg-indigo-500 selection:text-white antialiased">
+      {/* Dynamic Toast popup */}
+      {toast && (
+        <div className="fixed bottom-6 right-6 z-50 flex items-center p-4 rounded-xl shadow-xl bg-white border border-slate-100 text-slate-800 animate-bounce transition-all duration-300">
+          <div
+            className={`w-3 h-10 rounded-full mr-3.5 ${
+              toast.type === "success" ? "bg-emerald-500" : toast.type === "error" ? "bg-rose-500" : "bg-sky-500"
