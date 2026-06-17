@@ -287,3 +287,24 @@ export default function StudentDashboard() {
       result = result.filter(g => 
         g.code.toLowerCase().includes(q) || 
         g.name.toLowerCase().includes(q)
+      );
+    }
+
+    // 2. Filter by Semester Dropdown
+    if (transcriptSemesterFilter !== "all") {
+      result = result.filter(g => g.semester.toString() === transcriptSemesterFilter);
+    }
+
+    // 3. Sort by chosen parameter
+    result.sort((a, b) => {
+      switch (transcriptSortBy) {
+        case "semester-asc":
+          return a.semester - b.semester || a.code.localeCompare(b.code);
+        case "semester-desc":
+          return b.semester - a.semester || a.code.localeCompare(b.code);
+        case "nilai-desc":
+          return b.nilaiAkhir - a.nilaiAkhir;
+        case "nilai-asc":
+          return a.nilaiAkhir - b.nilaiAkhir;
+        case "name-asc":
+          return a.name.localeCompare(b.name);
