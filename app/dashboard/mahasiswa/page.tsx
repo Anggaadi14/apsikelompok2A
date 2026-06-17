@@ -308,3 +308,24 @@ export default function StudentDashboard() {
           return a.nilaiAkhir - b.nilaiAkhir;
         case "name-asc":
           return a.name.localeCompare(b.name);
+        case "name-desc":
+          return b.name.localeCompare(a.name);
+        default:
+          return 0;
+      }
+    });
+
+    return result;
+  };
+
+  const processedGrades = getFilteredAndSortedGrades();
+
+  // Color mappings for grade badges (rounded squares)
+  const getGradeBadgeStyle = (letter: string) => {
+    switch (letter) {
+      case "A":
+        return "bg-emerald-100 text-emerald-800 border border-emerald-200";
+      case "A-":
+        return "bg-emerald-50 text-emerald-600 border border-emerald-100";
+      case "B+":
+        return "bg-indigo-50 text-indigo-700 border border-indigo-100";
