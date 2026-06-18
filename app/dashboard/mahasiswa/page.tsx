@@ -391,3 +391,24 @@ export default function StudentDashboard() {
             >
               <span>{selectedSemester}</span>
               <svg className={`w-3.5 h-3.5 opacity-80 transition-transform ${activeSemesterDropdown ? "rotate-180" : ""}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+
+            {activeSemesterDropdown && (
+              <>
+                <div className="fixed inset-0 z-40" onClick={() => setActiveSemesterDropdown(false)} />
+                <div className="absolute right-0 mt-2.5 w-44 bg-white text-slate-800 rounded-xl shadow-xl border border-slate-100 py-1.5 z-50 text-xs font-semibold animate-fadeIn">
+                  {["Ganjil 2024/2025", "Genap 2023/2024", "Ganjil 2023/2024"].map((sem) => (
+                    <button
+                      key={sem}
+                      onClick={() => {
+                        setSelectedSemester(sem);
+                        setActiveSemesterDropdown(false);
+                        triggerToast(`Semester aktif diubah ke: ${sem}`, "info");
+                      }}
+                      className="w-full text-left px-4 py-2 hover:bg-slate-50 text-slate-700 hover:text-indigo-950 cursor-pointer"
+                    >
+                      {sem}
+                    </button>
+                  ))}
