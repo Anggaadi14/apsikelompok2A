@@ -370,3 +370,24 @@ export default function StudentDashboard() {
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.2} d="M4 6h16M4 12h16M4 18h16" />
             </svg>
+          </button>
+          
+          <div className="flex items-baseline gap-2">
+            <span className="text-lg font-extrabold tracking-tight bg-gradient-to-r from-amber-400 to-amber-300 bg-clip-text text-transparent">
+              SICPL - Portal Mahasiswa
+            </span>
+            <span className="hidden sm:inline text-xs text-indigo-300 font-bold border-l border-indigo-800 pl-2">
+              Prodi Teknik Industri UNS
+            </span>
+          </div>
+        </div>
+
+        <div className="flex items-center gap-2.5 md:gap-5">
+          {/* Semester dropdown pill selection */}
+          <div className="relative">
+            <button
+              onClick={() => setActiveSemesterDropdown(!activeSemesterDropdown)}
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-indigo-900/50 hover:bg-indigo-900 border border-indigo-800/40 text-xs font-bold transition active:scale-98 cursor-pointer text-indigo-100"
+            >
+              <span>{selectedSemester}</span>
+              <svg className={`w-3.5 h-3.5 opacity-80 transition-transform ${activeSemesterDropdown ? "rotate-180" : ""}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
