@@ -453,3 +453,24 @@ export default function StudentDashboard() {
       </header>
 
       {/* --- PAGE BODY (SIDEBAR + CONTENT CONTAINER) --- */}
+      <div className="flex-1 flex overflow-hidden">
+        {/* --- MOBILE SIDEBAR DRAWER BACKDROP --- */}
+        {isMobileMenuOpen && (
+          <div
+            className="fixed inset-0 z-40 bg-slate-900/60 backdrop-blur-sm md:hidden"
+            onClick={() => setIsMobileMenuOpen(false)}
+          />
+        )}
+
+        {/* --- SIDEBAR LEFT --- */}
+        <aside
+          className={`bg-white border-r border-slate-200 shrink-0 w-64 md:w-72 flex flex-col justify-between transition-all duration-300 z-40 absolute md:relative inset-y-0 left-0 md:translate-x-0 ${
+            isMobileMenuOpen ? "translate-x-0 pt-16 md:pt-0" : "-translate-x-full"
+          }`}
+        >
+          <div className="p-4 space-y-2">
+            <p className="text-[10px] uppercase font-bold tracking-wider text-slate-400 px-3 py-2">Navigasi Utama</p>
+            <nav className="space-y-1">
+              {[
+                {
+                  id: "dashboard",
