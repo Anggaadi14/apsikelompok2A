@@ -515,3 +515,24 @@ export default function StudentDashboard() {
                         : "border-transparent text-slate-500 hover:bg-slate-50 hover:text-slate-800"
                     }`}
                   >
+                    {item.icon}
+                    <span>{item.label}</span>
+                  </button>
+                );
+              })}
+            </nav>
+          </div>
+
+          <div className="p-4 bg-slate-50 border-t border-slate-200 text-center">
+            <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Sistem Capaian Kelulusan</p>
+            <p className="text-[9px] text-slate-400 font-medium mt-0.5">Departemen Teknik Industri © 2026</p>
+          </div>
+        </aside>
+
+        {/* --- MAIN SCROLLABLE CONTAINER --- */}
+        <main className="flex-1 overflow-y-auto p-4 md:p-6 space-y-6">
+          {/* Breadcrumb Info */}
+          <nav className="flex items-center gap-1.5 text-[10px] md:text-xs font-bold text-slate-400 uppercase tracking-wider">
+            <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+            </svg>
