@@ -536,3 +536,24 @@ export default function StudentDashboard() {
             <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
             </svg>
+            <span className="hover:text-slate-600 transition cursor-pointer">Mahasiswa</span>
+            <svg className="w-3 h-3 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+            </svg>
+            <span className="hover:text-slate-600 transition cursor-pointer">Portal</span>
+            <svg className="w-3 h-3 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+            </svg>
+            <span className="text-indigo-600 font-extrabold text-xs">{activeTab}</span>
+          </nav>
+
+          {/* TAB 1: DASHBOARD */}
+          {activeTab === "dashboard" && (
+            <div className="space-y-6">
+              {/* --- 1. PROFILE BANNER CARD (PURPLE GRADIENT) --- */}
+              <div className="bg-gradient-to-r from-violet-700 via-indigo-700 to-fuchsia-700 text-white rounded-2xl p-5 md:p-6 shadow-xl relative overflow-hidden flex flex-col md:flex-row md:items-center justify-between gap-6 transform hover:scale-[1.005] transition-all duration-300 border border-violet-800/10">
+                <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full filter blur-2xl -translate-y-12 translate-x-12" />
+                <div className="absolute -bottom-16 -left-16 w-48 h-48 bg-fuchsia-600/30 rounded-full filter blur-2xl" />
+
+                <div className="flex items-center gap-4 relative z-10">
+                  <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20 shadow">
