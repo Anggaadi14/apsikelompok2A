@@ -557,3 +557,23 @@ export default function StudentDashboard() {
 
                 <div className="flex items-center gap-4 relative z-10">
                   <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20 shadow">
+                    <svg className="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h2 className="text-xl md:text-2xl font-extrabold tracking-tight leading-tight">Ahmad Fadli</h2>
+                    <p className="text-xs md:text-sm font-semibold text-indigo-100 tracking-wide mt-1">NIM: I0320045</p>
+                    <p className="text-xs text-indigo-200 mt-0.5">Angkatan 2020 - Semester 5</p>
+                  </div>
+                </div>
+
+                <div className="flex flex-row md:flex-col items-center md:items-end justify-between md:justify-center border-t border-white/10 md:border-t-0 pt-4 md:pt-0 relative z-10 gap-3 md:gap-1">
+                  <div className="text-left md:text-right">
+                    <p className="text-[10px] md:text-xs font-bold tracking-widest text-indigo-200 uppercase leading-none">IPK</p>
+                    <p className="text-4xl md:text-5xl font-extrabold tracking-tighter mt-1">3.75</p>
+                  </div>
+
+                  <button
+                    onClick={handleDownloadReport}
+                    disabled={isDownloading}
