@@ -598,3 +598,24 @@ export default function StudentDashboard() {
                   </button>
                 </div>
               </div>
+
+              {/* --- 2. 4 STAT CARDS GRID --- */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div
+                  onClick={() => setHighlightedStat(highlightedStat === "tercapai" ? null : "tercapai")}
+                  className={`bg-white rounded-2xl p-5 border shadow-sm flex items-center justify-between transition-all duration-200 cursor-pointer ${
+                    highlightedStat === "tercapai" ? "ring-2 ring-emerald-500 scale-[1.02]" : "border-slate-200 hover:scale-[1.01]"
+                  }`}
+                >
+                  <div className="space-y-1">
+                    <p className="text-xs font-bold text-slate-400 uppercase tracking-wider">CPL Tercapai</p>
+                    <p className="text-2xl font-black text-slate-800">6<span className="text-sm font-bold text-slate-400">/10</span></p>
+                    <p className="text-[11px] font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full inline-block">60% tercapai</p>
+                  </div>
+                  <div className="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-500 shadow-sm shadow-emerald-100">
+                    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                  </div>
+                </div>
+
