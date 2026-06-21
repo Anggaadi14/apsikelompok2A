@@ -619,3 +619,23 @@ export default function StudentDashboard() {
                   </div>
                 </div>
 
+                <div
+                  onClick={() => setHighlightedStat(highlightedStat === "belum_tercapai" ? null : "belum_tercapai")}
+                  className={`bg-white rounded-2xl p-5 border shadow-sm flex items-center justify-between transition-all duration-200 cursor-pointer ${
+                    highlightedStat === "belum_tercapai" ? "ring-2 ring-rose-500 scale-[1.02]" : "border-slate-200 hover:scale-[1.01]"
+                  }`}
+                >
+                  <div className="space-y-1">
+                    <p className="text-xs font-bold text-slate-400 uppercase tracking-wider">Belum Tercapai</p>
+                    <p className="text-2xl font-black text-slate-800">2</p>
+                    <p className="text-[11px] font-bold text-rose-600 bg-rose-50 px-2 py-0.5 rounded-full inline-block">Perlu perbaikan</p>
+                  </div>
+                  <div className="w-12 h-12 rounded-2xl bg-rose-50 border border-rose-100 flex items-center justify-center text-rose-500 shadow-sm shadow-rose-100">
+                    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                  </div>
+                </div>
+
+                <div
+                  onClick={() => setHighlightedStat(highlightedStat === "belum_ditempuh" ? null : "belum_ditempuh")}
