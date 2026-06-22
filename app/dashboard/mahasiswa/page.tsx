@@ -639,3 +639,24 @@ export default function StudentDashboard() {
 
                 <div
                   onClick={() => setHighlightedStat(highlightedStat === "belum_ditempuh" ? null : "belum_ditempuh")}
+                  className={`bg-white rounded-2xl p-5 border shadow-sm flex items-center justify-between transition-all duration-200 cursor-pointer ${
+                    highlightedStat === "belum_ditempuh" ? "ring-2 ring-slate-400 scale-[1.02]" : "border-slate-200 hover:scale-[1.01]"
+                  }`}
+                >
+                  <div className="space-y-1">
+                    <p className="text-xs font-bold text-slate-400 uppercase tracking-wider">Belum Ditempuh</p>
+                    <p className="text-2xl font-black text-slate-800">2</p>
+                    <p className="text-[11px] font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full inline-block">MK belum diambil</p>
+                  </div>
+                  <div className="w-12 h-12 rounded-2xl bg-slate-100 border border-slate-200/60 flex items-center justify-center text-slate-500 shadow-sm">
+                    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M15 12H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                  </div>
+                </div>
+
+                <div
+                  onClick={() => {
+                    triggerToast("Rata-rata dihitung dari seluruh CPL yang bernilai", "success");
+                  }}
+                  className="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex items-center justify-between hover:scale-[1.01] transition-all duration-200 cursor-pointer"
