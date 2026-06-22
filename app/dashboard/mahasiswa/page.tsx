@@ -681,3 +681,24 @@ export default function StudentDashboard() {
                   <p className="text-xs text-slate-500 mt-1 leading-snug">
                     Nilai di atas garis merah (80) menunjukkan CPL tercapai. Abu-abu / kosong = belum ditempuh.
                   </p>
+                </div>
+
+                <div className="relative pt-6 min-h-[280px] w-full select-none">
+                  <div className="absolute inset-0 flex flex-col justify-between text-[10px] font-bold text-slate-400 py-8 pointer-events-none">
+                    <div className="w-full flex items-center gap-2">
+                      <span className="w-6 text-right shrink-0">100</span>
+                      <div className="flex-1 border-b border-dashed border-slate-200" />
+                    </div>
+                    <div className="w-full flex items-center gap-2 relative z-10">
+                      <span className="w-6 text-right text-rose-500 font-extrabold shrink-0">80</span>
+                      <div className="flex-1 border-b-2 border-dashed border-rose-500" />
+                      <span className="absolute right-0 -top-4 text-[9px] bg-rose-50 text-rose-600 px-2 py-0.5 rounded-md font-extrabold border border-rose-200 tracking-wide">TARGET MINIMUM</span>
+                    </div>
+                    <div className="w-full flex items-center gap-2">
+                      <span className="w-6 text-right shrink-0">75</span>
+                      <div className="flex-1 border-b border-dashed border-slate-200" />
+                    </div>
+                    <div className="w-full flex items-center gap-2">
+                      <span className="w-6 text-right shrink-0">50</span>
+                      <div className="flex-1 border-b border-dashed border-slate-200" />
+                    </div>
