@@ -660,3 +660,24 @@ export default function StudentDashboard() {
                     triggerToast("Rata-rata dihitung dari seluruh CPL yang bernilai", "success");
                   }}
                   className="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex items-center justify-between hover:scale-[1.01] transition-all duration-200 cursor-pointer"
+                >
+                  <div className="space-y-1">
+                    <p className="text-xs font-bold text-slate-400 uppercase tracking-wider">Rata-rata CPL</p>
+                    <p className="text-2xl font-black text-slate-800">85</p>
+                    <p className="text-[11px] font-bold text-amber-600 bg-amber-50 px-2 py-0.5 rounded-full inline-block">Target minimum: 80</p>
+                  </div>
+                  <div className="w-12 h-12 rounded-2xl bg-amber-50 border border-amber-100 flex items-center justify-center text-amber-500 shadow-sm shadow-amber-100 animate-pulse">
+                    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              {/* --- 3. CP CAPAIAN CHART CARD --- */}
+              <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 md:p-6 space-y-6 relative">
+                <div>
+                  <h3 className="text-base md:text-lg font-extrabold text-slate-800 tracking-tight">Grafik Capaian CPL 1-10</h3>
+                  <p className="text-xs text-slate-500 mt-1 leading-snug">
+                    Nilai di atas garis merah (80) menunjukkan CPL tercapai. Abu-abu / kosong = belum ditempuh.
+                  </p>
