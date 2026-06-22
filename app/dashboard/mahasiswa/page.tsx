@@ -702,3 +702,23 @@ export default function StudentDashboard() {
                       <span className="w-6 text-right shrink-0">50</span>
                       <div className="flex-1 border-b border-dashed border-slate-200" />
                     </div>
+                    <div className="w-full flex items-center gap-2">
+                      <span className="w-6 text-right shrink-0">0</span>
+                      <div className="flex-1 border-b border-slate-200/80" />
+                    </div>
+                  </div>
+
+                  <div className="h-[200px] flex items-end pl-8 pr-2 pb-8 relative z-20 gap-3 md:gap-4 lg:gap-6">
+                    {cplListInitial.map((cpl) => {
+                      const hasScore = cpl.score !== null;
+                      const scoreVal = cpl.score ?? 0;
+                      const heightPercent = `${scoreVal}%`;
+                      const isHighlighted = highlightedStat === null || cpl.status === highlightedStat;
+                      
+                      return (
+                        <div
+                          key={cpl.id}
+                          className="flex-1 flex flex-col items-center justify-end h-full group relative"
+                        >
+                          {hasScore ? (
+                            <div
