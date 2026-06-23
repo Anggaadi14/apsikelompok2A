@@ -764,3 +764,23 @@ export default function StudentDashboard() {
                     })}
                   </div>
 
+                  {hoveredCpl && (
+                    <div
+                      style={{
+                        position: "absolute",
+                        left: `${tooltipPos.x}px`,
+                        top: `${tooltipPos.y - 12}px`,
+                        transform: "translate(-50%, -100%)",
+                      }}
+                      className="z-30 w-64 bg-slate-900/95 text-white p-3.5 rounded-xl shadow-2xl border border-slate-700/50 text-[11px] font-semibold animate-fadeIn pointer-events-none backdrop-blur-md"
+                    >
+                      <div className="flex items-center justify-between border-b border-white/10 pb-1.5 mb-1.5">
+                        <span className="font-extrabold text-amber-400 uppercase tracking-widest">{hoveredCpl.code}</span>
+                        <span className="text-[10px] font-black bg-indigo-500 px-2 py-0.5 rounded-full uppercase">
+                          Nilai: {hoveredCpl.score}
+                        </span>
+                      </div>
+                      <p className="text-white/90 text-left line-clamp-2 leading-relaxed text-[10px] mb-2 font-medium">
+                        {hoveredCpl.name}
+                      </p>
+                      <div className="flex items-center justify-between mt-1 text-[9px] text-slate-300 border-t border-white/5 pt-1.5 font-bold uppercase tracking-wider">
