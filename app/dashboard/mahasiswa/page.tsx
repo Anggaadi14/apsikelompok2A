@@ -722,3 +722,24 @@ export default function StudentDashboard() {
                         >
                           {hasScore ? (
                             <div
+                              style={{ height: heightPercent }}
+                              onMouseEnter={(e) => {
+                                setHoveredCpl(cpl);
+                                const rect = e.currentTarget.getBoundingClientRect();
+                                setTooltipPos({
+                                  x: e.currentTarget.offsetLeft + rect.width / 2,
+                                  y: 200 - (scoreVal * 1.5),
+                                });
+                              }}
+                              onMouseLeave={() => setHoveredCpl(null)}
+                              className={`w-full rounded-t-lg transition-all duration-500 ease-out cursor-pointer relative shadow-sm ${
+                                isHighlighted
+                                  ? "bg-indigo-500/90 group-hover:bg-indigo-600 shadow-indigo-100 group-hover:scale-x-105 group-hover:shadow-md"
+                                  : "bg-indigo-200/40 opacity-30"
+                              }`}
+                            >
+                              <div className="absolute top-0 inset-x-0 h-1.5 rounded-t-lg bg-indigo-300/40" />
+                              <span className="absolute -top-6 inset-x-0 text-[10px] font-black text-center text-indigo-700 tracking-tighter opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                                {scoreVal}
+                              </span>
+                            </div>
