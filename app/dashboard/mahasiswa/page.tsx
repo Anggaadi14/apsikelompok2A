@@ -784,3 +784,24 @@ export default function StudentDashboard() {
                         {hoveredCpl.name}
                       </p>
                       <div className="flex items-center justify-between mt-1 text-[9px] text-slate-300 border-t border-white/5 pt-1.5 font-bold uppercase tracking-wider">
+                        <span>Status:</span>
+                        <span className={hoveredCpl.status === "tercapai" ? "text-emerald-400" : "text-rose-400"}>
+                          {hoveredCpl.status === "tercapai" ? "TERCAPAI (≥ 80)" : "PERLU PERBAIKAN (< 80)"}
+                        </span>
+                      </div>
+                      {hoveredCpl.courses.length > 0 && (
+                        <div className="mt-2 text-left text-[9px]">
+                          <p className="text-amber-300 font-extrabold uppercase tracking-wide mb-1">Mata Kuliah Penyumbang:</p>
+                          <div className="space-y-0.5">
+                            {hoveredCpl.courses.map((c) => (
+                              <div key={c.code} className="flex justify-between text-slate-300 text-[10px]">
+                                <span className="truncate max-w-[170px]">{c.name}</span>
+                                <span className="font-extrabold text-white text-right">{c.grade}</span>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  )}
+                </div>
