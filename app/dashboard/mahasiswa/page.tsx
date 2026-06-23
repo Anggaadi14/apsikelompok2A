@@ -743,3 +743,24 @@ export default function StudentDashboard() {
                                 {scoreVal}
                               </span>
                             </div>
+                          ) : (
+                            <div
+                              className={`w-full h-[15%] border-2 border-dashed rounded-t-lg bg-slate-50 transition-all duration-300 flex items-center justify-center ${
+                                isHighlighted ? "border-slate-300" : "border-slate-200/50 opacity-30"
+                              }`}
+                              title="Belum Ditempuh"
+                            >
+                              <span className="text-[9px] font-black text-slate-400 tracking-wider">-</span>
+                            </div>
+                          )}
+
+                          <span className={`absolute -bottom-6 text-[10px] font-extrabold tracking-tight transition-colors duration-200 ${
+                            hasScore ? "text-slate-600 group-hover:text-indigo-700" : "text-slate-400"
+                          }`}>
+                            {cpl.code}
+                          </span>
+                        </div>
+                      );
+                    })}
+                  </div>
+
