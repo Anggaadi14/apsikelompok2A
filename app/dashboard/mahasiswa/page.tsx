@@ -826,3 +826,23 @@ export default function StudentDashboard() {
                     <div
                       key={cpl.id}
                       className="bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all duration-300 shadow-sm"
+                    >
+                      <button
+                        onClick={() => {
+                          setExpandedCplCard(isExpanded ? null : cpl.id);
+                          triggerToast(isExpanded ? "Detail CPL ditutup" : `Melihat detail ${cpl.code}`, "info");
+                        }}
+                        className="w-full p-5 text-left flex items-start sm:items-center justify-between gap-4 cursor-pointer hover:bg-slate-50/50"
+                      >
+                        <div className="flex-1 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+                          <div className="flex items-center gap-2.5">
+                            <span className="text-xs font-black text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-lg border border-indigo-100 uppercase tracking-widest">
+                              {cpl.code}
+                            </span>
+                            <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider ${
+                              cpl.status === "tercapai"
+                                ? "bg-emerald-50 text-emerald-700 border border-emerald-100"
+                                : cpl.status === "belum_tercapai"
+                                ? "bg-rose-50 text-rose-700 border border-rose-100"
+                                : "bg-slate-100 text-slate-500"
+                            }`}>
