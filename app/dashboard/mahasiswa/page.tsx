@@ -846,3 +846,24 @@ export default function StudentDashboard() {
                                 ? "bg-rose-50 text-rose-700 border border-rose-100"
                                 : "bg-slate-100 text-slate-500"
                             }`}>
+                              {cpl.status.replace("_", " ")}
+                            </span>
+                          </div>
+                          <p className="font-bold text-slate-800 text-sm tracking-tight leading-snug sm:line-clamp-1 flex-1">
+                            {cpl.name}
+                          </p>
+                        </div>
+
+                        <div className="flex items-center gap-3 shrink-0">
+                          <div className="text-right">
+                            <p className="text-[9px] font-bold text-slate-400 uppercase tracking-wider leading-none">Capaian</p>
+                            <p className="text-base font-black text-slate-800 mt-0.5">
+                              {cpl.score !== null ? `${cpl.score}/100` : "-"}
+                            </p>
+                          </div>
+                          <svg
+                            className={`w-5 h-5 text-slate-400 transition-transform duration-200 ${isExpanded ? "rotate-90 text-indigo-600" : ""}`}
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24"
+                          >
