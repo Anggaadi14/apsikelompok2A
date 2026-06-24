@@ -805,3 +805,24 @@ export default function StudentDashboard() {
                     </div>
                   )}
                 </div>
+              </div>
+            </div>
+          )}
+
+          {/* TAB 2: DETAIL CPL */}
+          {activeTab === "detail-cpl" && (
+            <div className="space-y-6">
+              <div>
+                <h2 className="text-xl md:text-2xl font-black tracking-tight text-slate-800">Detail Capaian Pembelajaran Lulusan (CPL)</h2>
+                <p className="text-xs text-slate-500 mt-1 leading-snug">
+                  Berikut merupakan daftar rincian 10 parameter CPL Mahasiswa beserta sebaran mata kuliah pendukungnya. Klik pada kartu untuk melihat mata kuliah secara detail.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 gap-4">
+                {cplListInitial.map((cpl) => {
+                  const isExpanded = expandedCplCard === cpl.id;
+                  return (
+                    <div
+                      key={cpl.id}
+                      className="bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all duration-300 shadow-sm"
