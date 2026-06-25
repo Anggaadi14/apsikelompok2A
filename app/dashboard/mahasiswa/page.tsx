@@ -888,3 +888,24 @@ export default function StudentDashboard() {
                                     <tr className="bg-slate-100 border-b border-slate-200 text-slate-500 font-bold uppercase tracking-wider">
                                       <th className="px-4 py-2.5">Kode MK</th>
                                       <th className="px-4 py-2.5">Nama Mata Kuliah</th>
+                                      <th className="px-4 py-2.5 text-center">SKS</th>
+                                      <th className="px-4 py-2.5 text-right">Nilai Akhir</th>
+                                    </tr>
+                                  </thead>
+                                  <tbody className="divide-y divide-slate-100">
+                                    {cpl.courses.map((c) => (
+                                      <tr key={c.code} className="hover:bg-slate-50/80 transition-colors">
+                                        <td className="px-4 py-3 font-bold text-slate-500">{c.code}</td>
+                                        <td className="px-4 py-3 font-bold text-slate-800">{c.name}</td>
+                                        <td className="px-4 py-3 font-bold text-slate-600 text-center">{c.sks}</td>
+                                        <td className={`px-4 py-3 font-black text-right ${c.grade >= 80 ? "text-emerald-600" : "text-amber-600"}`}>
+                                          {c.grade.toFixed(2)}
+                                        </td>
+                                      </tr>
+                                    ))}
+                                  </tbody>
+                                </table>
+                              </div>
+                            </div>
+                          ) : (
+                            <div className="bg-white rounded-xl border border-slate-200 border-dashed p-6 text-center">
