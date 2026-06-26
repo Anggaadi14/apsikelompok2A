@@ -950,3 +950,24 @@ export default function StudentDashboard() {
                     </div>
                   </div>
                   
+                  <div className="space-y-3 md:border-l md:border-slate-100 md:pl-6">
+                    <div className="flex items-center">
+                      <span className="w-32 text-slate-400 uppercase tracking-wide">Nama</span>
+                      <span className="text-slate-800 font-extrabold">: Ahmad Fadli</span>
+                    </div>
+                    <div className="flex items-center">
+                      <span className="w-32 text-slate-400 uppercase tracking-wide">NIM</span>
+                      <span className="text-slate-800 font-extrabold">: I0320045</span>
+                    </div>
+                    <div className="flex items-center">
+                      <span className="w-32 text-slate-400 uppercase tracking-wide">Semester</span>
+                      <span className="text-slate-800">: 5 (Ganjil 2024/2025)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* --- 2. CONTROLS BAR (SEARCH, FILTERS, EXPORT) --- */}
+              <div className="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-3">
+                <div className="flex flex-col lg:flex-row gap-4 items-stretch lg:items-center justify-between">
+                  {/* Search Bar */}
