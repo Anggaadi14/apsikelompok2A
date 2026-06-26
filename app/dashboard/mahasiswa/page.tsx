@@ -929,3 +929,24 @@ export default function StudentDashboard() {
           {activeTab === "riwayat-nilai" && (
             <div className="space-y-6">
               <div>
+                <h2 className="text-xl md:text-2xl font-black tracking-tight text-slate-800">Riwayat Nilai & Mata Kuliah</h2>
+              </div>
+
+              {/* --- 1. METADATA HEADER PANEL --- */}
+              <div className="bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-sm">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-bold text-slate-500">
+                  <div className="space-y-3">
+                    <div className="flex items-center">
+                      <span className="w-32 text-slate-400 uppercase tracking-wide">Fakultas</span>
+                      <span className="text-slate-800">: Teknik</span>
+                    </div>
+                    <div className="flex items-center">
+                      <span className="w-32 text-slate-400 uppercase tracking-wide">Program Studi</span>
+                      <span className="text-slate-800">: Teknik Industri</span>
+                    </div>
+                    <div className="flex items-center">
+                      <span className="w-32 text-slate-400 uppercase tracking-wide">Kurikulum</span>
+                      <span className="text-slate-800">: 2020</span>
+                    </div>
+                  </div>
+                  
