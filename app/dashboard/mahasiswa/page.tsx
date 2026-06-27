@@ -1074,3 +1074,24 @@ export default function StudentDashboard() {
                       <tr className="bg-indigo-950 text-white font-extrabold border-b border-indigo-900/50">
                         <th rowSpan={3} className="px-4 py-4 w-12 text-center bg-[#152a42]">No</th>
                         <th rowSpan={3} className="px-4 py-4 w-16 text-center bg-[#152a42]">Semester</th>
+                        <th rowSpan={3} className="px-4 py-4 w-28 text-left bg-[#152a42] pl-6">Kode MK</th>
+                        <th rowSpan={3} className="px-6 py-4 text-left bg-[#152a42]">Nama Mata Kuliah</th>
+                        <th rowSpan={3} className="px-4 py-4 w-14 text-center bg-[#152a42]">SKS</th>
+                        
+                        <th colSpan={8} className="py-2.5 font-black uppercase text-center tracking-widest bg-indigo-900 border-l border-indigo-800/40 text-[10px]">
+                          Nilai
+                        </th>
+                      </tr>
+
+                      <tr className="bg-indigo-900 text-white font-extrabold border-b border-indigo-800/40 text-[10px]">
+                        <th colSpan={5} className="py-2 bg-amber-500 text-slate-950 font-black text-center tracking-wider uppercase border-l border-amber-400">
+                          NILAI DARI SISTEM
+                        </th>
+                        <th rowSpan={2} className="px-2 py-3.5 w-24 text-center bg-[#152a42] border-l border-indigo-800/40">NILAI AKHIR</th>
+                        <th rowSpan={2} className="px-2 py-3.5 w-24 text-center bg-[#152a42] border-l border-indigo-800/40">NILAI SKALA 100</th>
+                        <th rowSpan={2} className="px-4 py-3.5 w-20 text-center bg-[#152a42] border-l border-indigo-800/40">HURUF</th>
+                      </tr>
+
+                      <tr className="text-white font-black text-[9px] border-b border-slate-200">
+                        <th className="py-2.5 w-16 bg-rose-500 border-r border-rose-400/30 uppercase text-center leading-tight">
+                          UK1<br/><span className="text-[8px] opacity-90 font-bold">(TUGAS)</span>
