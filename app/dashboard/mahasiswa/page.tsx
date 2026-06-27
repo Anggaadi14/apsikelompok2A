@@ -1054,3 +1054,23 @@ export default function StudentDashboard() {
                     </button>
                   </div>
                 </div>
+
+                <div className="text-[10px] md:text-xs font-bold text-slate-400 px-1 pt-1">
+                  Menampilkan {processedGrades.length} dari {courseGradesInitial.length} mata kuliah
+                </div>
+              </div>
+
+              {/* --- 3. HIGH-FIDELITY GRADINGS TABLE (MULTICOLOR CODES & MULTI-GRID HEADERS) --- */}
+              <div className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                <div className="overflow-x-auto">
+                  <table className="w-full border-collapse text-xs text-center min-w-[900px]">
+                    <thead>
+                      <tr className="bg-white text-slate-800 font-extrabold text-xs text-left border-b border-slate-100">
+                        <td colSpan={13} className="px-6 py-4.5 tracking-wider uppercase font-black text-slate-900 border-none">
+                          Sebelas Maret University
+                        </td>
+                      </tr>
+
+                      <tr className="bg-indigo-950 text-white font-extrabold border-b border-indigo-900/50">
+                        <th rowSpan={3} className="px-4 py-4 w-12 text-center bg-[#152a42]">No</th>
+                        <th rowSpan={3} className="px-4 py-4 w-16 text-center bg-[#152a42]">Semester</th>
