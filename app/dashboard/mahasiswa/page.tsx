@@ -1012,3 +1012,24 @@ export default function StudentDashboard() {
 
                     <div className="flex items-center gap-2">
                       <div className="p-2.5 rounded-xl border border-slate-200/80 text-slate-400 bg-slate-50/30">
+                        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4" />
+                        </svg>
+                      </div>
+                      <select
+                        value={transcriptSortBy}
+                        onChange={(e) => setTranscriptSortBy(e.target.value)}
+                        className="px-3.5 py-2.5 text-xs bg-white border border-slate-200 rounded-xl text-slate-700 font-bold focus:outline-none focus:ring-1 focus:ring-indigo-600 cursor-pointer"
+                      >
+                        <option value="semester-asc">Semester (1–5)</option>
+                        <option value="semester-desc">Semester (5–1)</option>
+                        <option value="nilai-desc">Nilai Akhir (Tinggi)</option>
+                        <option value="nilai-asc">Nilai Akhir (Rendah)</option>
+                        <option value="name-asc">Nama Mata Kuliah (A-Z)</option>
+                        <option value="name-desc">Nama Mata Kuliah (Z-A)</option>
+                      </select>
+                    </div>
+
+                    <button
+                      onClick={handleExportExcel}
+                      disabled={isExporting}
