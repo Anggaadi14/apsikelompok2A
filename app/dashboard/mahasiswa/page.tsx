@@ -1116,3 +1116,23 @@ export default function StudentDashboard() {
                         processedGrades.map((grade, index) => (
                           <tr key={grade.code} className="hover:bg-slate-50/60 transition-colors">
                             <td className="px-4 py-4 text-center text-slate-400 font-bold bg-slate-50/20">
+                              {index + 1}
+                            </td>
+                            <td className="px-4 py-4 text-center font-bold text-slate-500">
+                              {grade.semester}
+                            </td>
+                            <td className="px-4 py-4 text-left font-extrabold text-slate-500 pl-6 tracking-wide">
+                              {grade.code}
+                            </td>
+                            <td className="px-6 py-4 text-left font-extrabold text-slate-800 max-w-xs truncate">
+                              {grade.name}
+                            </td>
+                            <td className="px-4 py-4 text-center font-bold text-slate-600">
+                              {grade.sks}
+                            </td>
+                            
+                            <td className="px-2 py-4 text-center font-semibold text-slate-500 bg-rose-50/10 border-r border-slate-100">
+                              {grade.uk1}
+                            </td>
+                            <td className="px-2 py-4 text-center font-semibold text-slate-500 bg-orange-50/10 border-r border-slate-100">
+                              {grade.uk2}
