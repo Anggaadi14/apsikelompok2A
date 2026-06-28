@@ -1095,3 +1095,24 @@ export default function StudentDashboard() {
                       <tr className="text-white font-black text-[9px] border-b border-slate-200">
                         <th className="py-2.5 w-16 bg-rose-500 border-r border-rose-400/30 uppercase text-center leading-tight">
                           UK1<br/><span className="text-[8px] opacity-90 font-bold">(TUGAS)</span>
+                        </th>
+                        <th className="py-2.5 w-16 bg-orange-500 border-r border-orange-400/30 uppercase text-center leading-tight">
+                          UK2<br/><span className="text-[8px] opacity-90 font-bold">(UTS)</span>
+                        </th>
+                        <th className="py-2.5 w-16 bg-teal-600 border-r border-teal-500/30 uppercase text-center leading-tight">
+                          UK3<br/><span className="text-[8px] opacity-90 font-bold">(UAS)</span>
+                        </th>
+                        <th className="py-2.5 w-16 bg-sky-500 border-r border-sky-400/30 uppercase text-center leading-tight">
+                          UK4<br/><span className="text-[8px] opacity-90 font-bold">(PARTISIPATIF)</span>
+                        </th>
+                        <th className="py-2.5 w-16 bg-indigo-600 border-r border-indigo-500/30 uppercase text-center leading-tight">
+                          UK5<br/><span className="text-[8px] opacity-90 font-bold">(PROYEK)</span>
+                        </th>
+                      </tr>
+                    </thead>
+
+                    <tbody className="divide-y divide-slate-100 text-[11px] font-bold text-slate-700">
+                      {processedGrades.length > 0 ? (
+                        processedGrades.map((grade, index) => (
+                          <tr key={grade.code} className="hover:bg-slate-50/60 transition-colors">
+                            <td className="px-4 py-4 text-center text-slate-400 font-bold bg-slate-50/20">
