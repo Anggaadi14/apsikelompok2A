@@ -1136,3 +1136,24 @@ export default function StudentDashboard() {
                             </td>
                             <td className="px-2 py-4 text-center font-semibold text-slate-500 bg-orange-50/10 border-r border-slate-100">
                               {grade.uk2}
+                            </td>
+                            <td className="px-2 py-4 text-center font-semibold text-slate-500 bg-teal-50/10 border-r border-slate-100">
+                              {grade.uk3}
+                            </td>
+                            <td className="px-2 py-4 text-center font-semibold text-slate-500 bg-sky-50/10 border-r border-slate-100">
+                              {grade.uk4}
+                            </td>
+                            <td className="px-2 py-4 text-center font-semibold text-slate-500 bg-indigo-50/10 border-r border-slate-100">
+                              {grade.uk5}
+                            </td>
+
+                            <td className="px-2 py-4 text-center font-black text-slate-800 border-r border-slate-100 bg-slate-50/20">
+                              {grade.nilaiAkhir.toFixed(2)}
+                            </td>
+                            <td className="px-2 py-4 text-center font-black text-slate-800 border-r border-slate-100 bg-slate-50/20">
+                              {grade.nilaiSkala100.toFixed(2)}
+                            </td>
+                            <td className="px-4 py-4 text-center">
+                              <span className={`inline-block w-8 py-1 rounded-md text-[10px] font-black text-center uppercase tracking-tight shadow-sm ${getGradeBadgeStyle(grade.gradeLetter)}`}>
+                                {grade.gradeLetter}
+                              </span>
