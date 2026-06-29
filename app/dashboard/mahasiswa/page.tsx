@@ -1157,3 +1157,24 @@ export default function StudentDashboard() {
                               <span className={`inline-block w-8 py-1 rounded-md text-[10px] font-black text-center uppercase tracking-tight shadow-sm ${getGradeBadgeStyle(grade.gradeLetter)}`}>
                                 {grade.gradeLetter}
                               </span>
+                            </td>
+                          </tr>
+                        ))
+                      ) : (
+                        <tr>
+                          <td colSpan={13} className="py-12 text-slate-400 font-bold text-sm text-center">
+                            Tidak ada mata kuliah yang cocok dengan kata kunci atau filter Anda.
+                          </td>
+                        </tr>
+                      )}
+                    </tbody>
+                  </table>
+                </div>
+
+                <div className="bg-slate-50 border-t border-slate-200 px-6 py-4.5 flex items-center justify-between text-xs text-slate-400 font-bold">
+                  <p>Menampilkan {processedGrades.length} Mata Kuliah Terpilih</p>
+                  <p>Sistem Capaian Pembelajaran Lulusan Terpadu</p>
+                </div>
+              </div>
+            </div>
+          )}
